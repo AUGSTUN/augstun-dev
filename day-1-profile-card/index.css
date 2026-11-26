@@ -1,0 +1,198 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(129, 140, 248, 0.35), transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(222, 184, 135, 0.45), transparent 50%),
+        #0b0d12;
+    color: white;
+}
+
+/*black profile card*/
+
+/* .profile-card {
+    padding: 32px 24px;
+    width: 300px;
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    margin: 0 auto;
+    background-color: #111318;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+} */
+
+
+.profile-card {
+    padding: 32px 24px;
+    width: 300px;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.14),
+        rgba(17, 19, 24, 0.18) 60%,
+        rgba(255, 255, 255, 0.05)
+    );
+    backdrop-filter: blur(8px) saturate(130%);
+    -webkit-backdrop-filter: blur(8px) saturate(130%);
+    border-radius: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.45);
+    border-left: 1px solid rgba(255, 255, 255, 0.28);
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+}
+
+a{
+    text-decoration: none;
+    font-size: 22px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: white;
+    margin-top: 6px;
+    transition: 0.2s ease;
+    height: 46px;
+    width: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a:hover{
+    background-color: white;
+    color:black;
+    transform: translateY(-2px);
+}
+
+/* Brand-colored hover states on your social icons */
+.yt:hover {
+  background-color: #ff0000;
+  border-color: #ff0000;
+  color: #ffffff;
+}
+
+.insta:hover {
+  background-color: #e1306c;
+  border-color: #e1306c;
+  color: #ffffff;
+}
+
+.github:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #111318;
+}
+
+.social-link{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.card-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.card-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #818cf8;
+  letter-spacing: 0.04em;
+}
+
+.bio{
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.87rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #71717a;
+    text-align: center;
+    max-width: 260px;
+    margin: 4px auto 8px;
+}
+
+.skills {
+  list-style: none;      /* Removes default bullet dots */
+  padding: 0;            /* Removes default left indentation on ul */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 250px;
+  margin: 4px 0;
+}
+
+.skill-tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+color: #a5b4fc;
+  background-color: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  padding: 5px 11px;
+  border-radius: 999px;
+  transition: 0.2s ease;
+}
+
+.skill-tag:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 24px 0 20px 28px;
+  padding: 8px 16px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+
+  /* Matches your clear glass card */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #22c55e;
+  box-shadow: 0 0 8px #22c55e;
+}
