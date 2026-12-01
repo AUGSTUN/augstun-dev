@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2</title>
+    <link rel="stylesheet" href="/day_2/index.css">
+</head>
+<body>
+    <!-- <h1>Today, i m watching proper tutorial for html and css.I can show it here for copyright reasons.You can stay here for vibes. i will start making something after i watch something</h1>
+    <p>Lets create one form today, its part of html and quite imp</p>
+    <h1>OK SO WE ARE CREATING A GAME FORM WITH HTML AND CSS, SOMETHING LIKE TOURNAMENT SIGN UP ? LET SEE</h1> -->
+
+
+    <form>
+        <label for="full_name">Full Name</label>
+        <input type="text" name="full_name" id="full_name" required placeholder="Enter your full name">
+        <br>
+        <label for="riot_id">Riot ID</label>
+        <input type="text" name="riot_id" id="riot_id" placeholder="PLAYER#TAG">
+        <br>
+        <label for="email">Email Address</label>
+        <input type="email" name="email" id="email" required placeholder="player@gmail.com">
+        <br>
+        <label for="pass">Password</label>
+        <input type="password" name="pass" id="pass" minlength="6" required>
+        <br>
+        <label for="role">Primary Role</label>
+        <select id="role" name="role">
+        <option value="" disabled selected>Choose a role</option>
+        <option value="duelist">Duelist</option>
+        <option value="controller">Controller</option>
+        <option value="sentinel">Sentinel</option>
+        <option value="initiator">Initiator</option>
+        </select>
+        <br>
+        <fieldset>
+            <legend>Preferred Server</legend>
+            <div>
+                <input type="radio" name="server" id="server-mumbai" checked>
+                <label for="server-mumbai">Mumbai</label>
+            </div>
+            <div>
+                <input type="radio" name="server" id="server-singapore">
+                <label for="server-singapore">Singapore</label>
+            </div>
+            <div>
+                <input type="radio" name="server" id="server-tokyo">
+                <label for="server-tokyo">Tokyo</label>
+            </div>
+        </fieldset>
+        <br>
+        <p>Available Match Days:</p>
+        <div class="checkbox-row">
+        <input type="checkbox" name="available" id="day-friday" value="friday">
+        <label for="day-friday">Friday</label>
+        </div>
+        <div>
+        <input type="checkbox" name="available" id="day-saturday" value="saturday">
+        <label for="day-saturday">Saturday</label>
+        </div>
+        <div>
+        <input type="checkbox" name="available" id="day-sunday" value="sunday">
+        <label for="day-sunday">Sunday</label>
+        </div>
+        <br>
+        <textarea name="bio" id="bio" placeholder="Share your rank, past tourney experience, or team name..."></textarea>
+        <br>
+        <button type="submit">Register Squad</button>
+    </form>
+</body>
+</html>
